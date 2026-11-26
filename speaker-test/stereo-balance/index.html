@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Speaker Stereo Balance & Audio Test - Left & Right Check</title>
+  <meta name="description" content="Test left and right stereo speakers and check audio clarity with our free 7-band frequency sweep. Spot distortion, rattling, and muffled sound online.">
+  <meta name="keywords" content="speaker stereo test, left right audio test, stereo balance check, test phone speaker online, speaker rattle test, sound frequency test">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://fixmyspeaker.group/speaker-test/stereo-balance/">
+  <link rel="sitemap" type="application/xml" title="Sitemap" href="../../sitemap.xml">
+
+  <!-- OpenGraph / Social Meta Tags -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://fixmyspeaker.group/speaker-test/stereo-balance/">
+  <meta property="og:title" content="Speaker Stereo Balance & Audio Test - Left & Right Check">
+  <meta property="og:description" content="Test left and right stereo speakers and check audio clarity with our free 7-band frequency sweep. Spot distortion, rattling, and muffled sound online.">
+  <meta property="og:image" content="https://fixmyspeaker.group/assets/og-image.jpg">
+  <meta property="og:site_name" content="Fix My Speaker">
+
+  <!-- Twitter Meta Tags -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Speaker Stereo Balance & Audio Test - Left & Right Check">
+  <meta name="twitter:description" content="Test left and right stereo speakers and check audio clarity with our free 7-band frequency sweep. Spot distortion, rattling, and muffled sound online.">
+  <meta name="twitter:image" content="https://fixmyspeaker.group/assets/og-image.jpg">
+
+  <!-- Theme Color & Icons -->
+  <meta name="theme-color" content="#0077B6">
+  <link rel="manifest" href="../../manifest.json">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="../../css/styles.css">
+
+  <!-- Structured Data: WebApplication, BreadcrumbList, FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "@id": "https://fixmyspeaker.group/speaker-test/stereo-balance/#webapp",
+        "name": "Fix My Speaker - Stereo Balance & Audio Tester",
+        "url": "https://fixmyspeaker.group/speaker-test/stereo-balance/",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "All",
+        "browserRequirements": "Requires Web Audio API support",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "description": "Online stereo channel isolation and 7-band frequency clarity matrix to evaluate speaker health and identify blown or rattling transducers."
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://fixmyspeaker.group/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Speaker Test",
+            "item": "https://fixmyspeaker.group/#cleaner-engine"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Stereo Balance",
+            "item": "https://fixmyspeaker.group/speaker-test/stereo-balance/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://fixmyspeaker.group/speaker-test/stereo-balance/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How do I know if my phone speaker is blown or just wet?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A wet speaker sounds quiet and muffled because moisture dampens diaphragm vibrations without distorting tone purity. A blown speaker creates a loud, raspy buzz or scratching sound across specific mid-to-high frequencies even after thorough drying."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does the stereo balance test work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The test alternates pure tone playback between Left and Right stereo channels. This enables you to compare channel loudness and identify whether one earbud or speaker port is quieter than the other."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- HEADER NAVIGATION -->
+  <header class="site-header" role="banner">
+    <div class="header-accent-bar" aria-hidden="true"></div>
+    <div class="nav-wrapper">
+      <a href="../../index.html" class="brand-logo" aria-label="Fix My Speaker Home">
+        <div class="brand-icon-wrap" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" fill="currentColor"/>
+            <path d="M15.54 8.46a5 5 0 0 1 0 7.07"/>
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14"/>
+          </svg>
+        </div>
+        <span class="brand-name">Fix My Speaker</span>
+      </a>
+
+      <nav class="main-nav" role="navigation" aria-label="Main Navigation">
+        <button class="mobile-menu-toggle" id="mobileMenuBtn" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+
+        <ul class="nav-menu" id="navLinks">
+          <li><a href="../../index.html#cleaner-engine" class="nav-link">Acoustic Cleaner</a></li>
+          <li><a href="../../index.html#quick-diagnostic" class="nav-link">Diagnostic Triage</a></li>
+          <li><a href="../../index.html#recovery-protocol" class="nav-link">Water Protocol</a></li>
+          <li><a href="../../index.html#methods-comparison" class="nav-link">Methods Comparison</a></li>
+          <li><a href="../../index.html#mic-tester" class="nav-link">Mic & Audio Check</a></li>
+          <li><a href="../../index.html#faq" class="nav-link">Physics & FAQ</a></li>
+          <li><a href="#cleaner-engine" class="nav-cta-btn"><span>⚡ Start Ejection</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main role="main">
+    <section class="hero-engine-section" id="cleaner-engine" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="hero-headline-wrap">
+          <h1 class="hero-title" id="hero-title">
+            Speaker Stereo Balance & Audio Test with <span class="highlight-text">Acoustic Frequencies</span>
+          </h1>
+          <p class="hero-subtitle">
+            Isolate left and right stereo channels, detect muffled sound, and pinpoint rattling voice coil distortion across 7 frequency bands.
+          </p>
+        </div>
+
+        <!-- INTERACTIVE ENGINE CARD -->
+        <div class="engine-card">
+          <div class="mode-tabs-grid" role="tablist">
+            <button class="mode-tab" data-mode="water" role="tab" aria-selected="false">
+              <span class="tab-icon">💧</span>
+              <span class="tab-title">Water Eject</span>
+              <span class="tab-freq">165 Hz Pulsed</span>
+            </button>
+            <button class="mode-tab" data-mode="dust" role="tab" aria-selected="false">
+              <span class="tab-icon">🌪️</span>
+              <span class="tab-title">Dust & Lint</span>
+              <span class="tab-freq">200–260 Hz Tremolo</span>
+            </button>
+            <button class="mode-tab" data-mode="deep" role="tab" aria-selected="false">
+              <span class="tab-icon">🔊</span>
+              <span class="tab-title">Deep Vibration</span>
+              <span class="tab-freq">100–165 Hz Bursts</span>
+            </button>
+            <button class="mode-tab" data-mode="manual" role="tab" aria-selected="false">
+              <span class="tab-icon">🎛️</span>
+              <span class="tab-title">Manual Lab</span>
+              <span class="tab-freq">20 Hz – 20 kHz</span>
+            </button>
+            <button class="mode-tab active" data-mode="stereo" data-target="stereo" role="tab" aria-selected="true">
+              <span class="tab-icon">⚖️</span>
+              <span class="tab-title">Stereo & Sweep</span>
+              <span class="tab-freq">L/R Diagnostic</span>
+            </button>
+          </div>
+
+          <div class="engine-main-area">
+            <div class="trigger-column">
+              <div class="big-trigger-wrapper">
+                <div class="pulse-ring" id="livePulseRing" aria-hidden="true"></div>
+                <button class="main-trigger-btn" id="mainPlayBtn" aria-label="Start Acoustic Diagnostic">
+                  <svg class="btn-icon" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                  <span class="btn-text" id="mainBtnText">START TEST</span>
+                  <span class="btn-sub" id="mainBtnSub">Click to evaluate audio</span>
+                </button>
+              </div>
+
+              <div class="countdown-badge" title="Remaining time in cycle">
+                <span aria-hidden="true">⏱️</span>
+                <span id="timerDisplay">01:00</span>
+              </div>
+            </div>
+
+            <div class="visualizer-column">
+              <div class="visualizer-box">
+                <div class="vis-header">
+                  <span class="active-mode-tag" id="activeModeBadge">⚖️ Stereo & Sweep</span>
+                  <span style="font-size: 0.75rem; font-weight: 700; color: #4FACFE;">REAL-TIME FFT & WAVEFORM</span>
+                </div>
+                <div class="canvas-container">
+                  <canvas id="visualizerCanvas" aria-label="Acoustic frequency and waveform real-time visualizer"></canvas>
+                </div>
+              </div>
+
+              <div class="engine-pro-tip">
+                <span>💡</span>
+                <span><strong>Diagnostic Tip:</strong> Listen carefully as audio pans between left and right speakers to confirm equal loudness.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="engine-controls-bar">
+            <div class="control-group">
+              <label for="durationSelect" class="control-label">Cycle Duration:</label>
+              <select id="durationSelect" class="styled-select" aria-label="Cycle Duration">
+                <option value="60" selected>60 Seconds</option>
+                <option value="0">Continuous</option>
+              </select>
+            </div>
+
+            <div class="control-group">
+              <label for="volumeSlider" class="control-label">Acoustic Gain:</label>
+              <div class="volume-control-wrap">
+                <input type="range" id="volumeSlider" class="volume-slider" min="0" max="1" step="0.05" value="0.9" aria-label="Volume Gain Slider">
+                <span class="volume-val-badge" id="volumeValue">90%</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- SUB-PANEL 5: STEREO CONTROLS -->
+          <div class="sub-panel" id="stereoControls">
+            <div class="sub-panel-title">
+              <span>⚖️ Stereo Channel Balance & 7-Band Stepped Frequency Diagnostic</span>
+            </div>
+            <p class="sub-panel-desc">
+              Isolate left vs. right stereo channels to detect muffled earpieces, bottom loudspeakers, or blown transducers.
+            </p>
+
+            <div class="stereo-visual-grid">
+              <div class="speaker-card" id="leftSpeakerCard">
+                <div class="speaker-anim-wrap">
+                  <div class="speaker-sound-wave" id="leftWaveAnim"></div>
+                  <div class="speaker-cone-icon">📢</div>
+                </div>
+                <h4 class="speaker-title">Left Speaker</h4>
+                <span class="speaker-state-badge" id="leftSpeakerBadge">Idle</span>
+                <button class="pan-btn pan-channel-btn" data-channel="left">◀ Test Left Channel</button>
+              </div>
+
+              <div class="speaker-card active-center" id="centerSpeakerCard">
+                <div class="speaker-anim-wrap">
+                  <div class="speaker-sound-wave" id="centerWaveAnim"></div>
+                  <div class="speaker-cone-icon">⚖️</div>
+                </div>
+                <h4 class="speaker-title">Both Channels</h4>
+                <span class="speaker-state-badge" id="centerSpeakerBadge">Center</span>
+                <button class="pan-btn pan-channel-btn active" data-channel="center">◀ Center (Both) ▶</button>
+              </div>
+
+              <div class="speaker-card" id="rightSpeakerCard">
+                <div class="speaker-anim-wrap">
+                  <div class="speaker-sound-wave" id="rightWaveAnim"></div>
+                  <div class="speaker-cone-icon">📢</div>
+                </div>
+                <h4 class="speaker-title">Right Speaker</h4>
+                <span class="speaker-state-badge" id="rightSpeakerBadge">Idle</span>
+                <button class="pan-btn pan-channel-btn" data-channel="right">Test Right Channel ▶</button>
+              </div>
+            </div>
+
+            <div class="alternating-test-card">
+              <div class="alt-header">
+                <div>
+                  <strong>🔄 Automated Alternating L ➔ R Comparison Test</strong>
+                  <p style="font-size: 0.82rem; color: var(--text-muted); margin-top: 2px;">
+                    Plays 2.5s on Left, then switches automatically to Right. Ideal for spotting balance loss.
+                  </p>
+                </div>
+              </div>
+              <button class="panel-trigger-btn" id="alternatingTestBtn" style="margin-top: 10px;">
+                <span>🔄 Start Alternating L ➔ R Sound Test</span>
+              </button>
+            </div>
+
+            <div class="bands-matrix-card">
+              <div class="bands-header">
+                <strong>⚡ Instant 7-Band Audio Clarity Matrix:</strong>
+              </div>
+              <div class="bands-grid" id="bandsGrid">
+                <button class="band-btn" data-freq="100"><span class="band-freq">100 Hz</span><span class="band-name">Sub-Bass</span></button>
+                <button class="band-btn" data-freq="250"><span class="band-freq">250 Hz</span><span class="band-name">Fluid Damping</span></button>
+                <button class="band-btn" data-freq="500"><span class="band-freq">500 Hz</span><span class="band-name">Chamber Damp</span></button>
+                <button class="band-btn" data-freq="1000"><span class="band-freq">1 kHz</span><span class="band-name">Vocal Band</span></button>
+                <button class="band-btn" data-freq="2000"><span class="band-freq">2 kHz</span><span class="band-name">Coil Buzz</span></button>
+                <button class="band-btn" data-freq="4000"><span class="band-freq">4 kHz</span><span class="band-name">Mesh Block</span></button>
+                <button class="band-btn" data-freq="8000"><span class="band-freq">8 kHz</span><span class="band-name">Crisp Treble</span></button>
+              </div>
+              <div class="band-status-display" id="bandStatusDisplay">Click any band above for a 2.5s clarity check.</div>
+            </div>
+          </div>
+
+          <div class="sub-panel" id="waterControls" style="display: none;"></div>
+          <div class="sub-panel" id="dustControls" style="display: none;"></div>
+          <div class="sub-panel" id="deepControls" style="display: none;"></div>
+          <div class="sub-panel" id="manualControls" style="display: none;"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- STRUCTURED FOOTER -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-top-grid">
+        <div class="footer-brand">
+          <h3>Fix My Speaker</h3>
+          <p>The open-access acoustic cleaner and diagnostic suite powered by the Web Audio API.</p>
+        </div>
+
+        <div class="footer-column">
+          <h4>Acoustic Tools</h4>
+          <ul class="footer-links">
+            <li><a href="../../index.html#cleaner-engine">165 Hz Water Eject</a></li>
+            <li><a href="../../index.html#cleaner-engine">Dust & Lint Pulse</a></li>
+            <li><a href="../../index.html#cleaner-engine">Deep Agitation Bursts</a></li>
+            <li><a href="../../index.html#cleaner-engine">Manual Waveform Lab</a></li>
+            <li><a href="../../index.html#cleaner-engine">Stereo Channel Tester</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h4>Device Silos</h4>
+          <ul class="footer-links">
+            <li><a href="../../water-eject/iphone/index.html">iPhone Water Eject</a></li>
+            <li><a href="../../water-eject/samsung-galaxy/index.html">Samsung Galaxy Audio</a></li>
+            <li><a href="../../water-eject/airpods/index.html">AirPods & Earbuds</a></li>
+            <li><a href="../../water-eject/apple-watch/index.html">Apple Watch Sound Pulse</a></li>
+            <li><a href="../../dust-cleaner/phone-speaker/index.html">Phone Dust Cleaner</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h4>Legal & Science</h4>
+          <ul class="footer-links">
+            <li><a href="../../index.html#recovery-protocol">Water Damage Protocol</a></li>
+            <li><a href="../../index.html#methods-comparison">Methods Comparison</a></li>
+            <li><a href="../../index.html#faq">Acoustic Physics FAQ</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; <span id="currentYear">2026</span> Fix My Speaker. All rights reserved.</div>
+        <div>Engineered with HTML5, CSS3 & Web Audio API</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="../../js/audio-engine.js"></script>
+  <script src="../../js/visualizer.js"></script>
+  <script src="../../js/diagnostic.js"></script>
+  <script src="../../js/app.js"></script>
+  <script>
+    document.getElementById('currentYear').textContent = new Date().getFullYear();
+    // Default to Stereo mode on this page
+    window.addEventListener('DOMContentLoaded', () => {
+      const stereoTab = document.querySelector('.mode-tab[data-mode="stereo"]');
+      if (stereoTab) stereoTab.click();
+    });
+  </script>
+</body>
+</html>

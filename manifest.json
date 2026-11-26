@@ -1,0 +1,21 @@
+{
+  "name": "Fix My Speaker - Acoustic Water & Dust Ejector",
+  "short_name": "FixMySpeaker",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F3F8FB",
+  "theme_color": "#0077B6",
+  "description": "Acoustic frequency speaker cleaner and diagnostic tester powered by Web Audio API.",
+  "icons": [
+    {
+      "src": "/assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
